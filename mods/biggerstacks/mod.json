@@ -11,7 +11,9 @@
     "0.10.0-beta"
   ],
   "kind": "feature",
-  "depends": ["Game"],
+  "depends": [
+    "Game"
+  ],
   "leagues": "all",
   "enabled": true
 }
